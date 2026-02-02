@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <svg width="1000" height="800" xmlns="http://www.w3.org/2000/svg">
+            <!-- Background -->
+            <rect width="1000" height="800" class="background" />
+
+            <!-- Header -->
+            <rect x="0" y="0" width="1000" height="60" class="header-bg" />
+            <text x="20" y="25" class="title">📁 File Tree: TYPESCRIPT</text>
+            <text x="20" y="45" class="subtitle">
+                Generated: 02/02/2026 12:43:44 | FileTree Pro Extension
+            </text>
+
+            <!-- Tree Structure -->
+            <line x1="15" y1="80" x2="25" y2="80" class="line" />
+            <text x="30" y="85" class="icon">📄</text>
+            <text x="55" y="85" class="file-text">index.d.ts</text>
+            <line x1="15" y1="115" x2="25" y2="115" class="line" />
+            <text x="30" y="120" class="icon">🌐</text>
+            <text x="55" y="120" class="file-text">index.html</text>
+            <line x1="15" y1="150" x2="25" y2="150" class="line" />
+            <text x="30" y="155" class="icon">📄</text>
+            <text x="55" y="155" class="file-text">index.js</text>
+            <line x1="15" y1="185" x2="25" y2="185" class="line" />
+            <text x="30" y="190" class="icon">📄</text>
+            <text x="55" y="190" class="file-text">index.ts</text>
+            <line x1="15" y1="220" x2="25" y2="220" class="line" />
+            <text x="30" y="225" class="icon">📄</text>
+            <text x="55" y="225" class="file-text">test.js</text>
+            <line x1="15" y1="255" x2="25" y2="255" class="line" />
+            <text x="30" y="260" class="icon">⚙️</text>
+            <text x="55" y="260" class="file-text">tsconfig.json</text>
+        </svg>
+
+        <script type="module" src="./dist/index.js"></script>
+        <!-- <script src="test.js"></script> -->
+    </body>
+</html>

@@ -1,0 +1,36 @@
+.title {
+    font-family: "Arial", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    fill: #2c3e50;
+}
+.subtitle {
+    font-family: "Arial", sans-serif;
+    font-size: 12px;
+    fill: #7f8c8d;
+}
+.folder-text {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 14px;
+    fill: #27ae60;
+    font-weight: bold;
+}
+.file-text {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 14px;
+    fill: #3498db;
+}
+.icon {
+    font-family: "Arial", sans-serif;
+    font-size: 16px;
+}
+.line {
+    stroke: #bdc3c7;
+    stroke-width: 1.5;
+}
+.background {
+    fill: #f8f9fa;
+}
+.header-bg {
+    fill: #ecf0f1;
+}
